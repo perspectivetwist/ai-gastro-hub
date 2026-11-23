@@ -1,0 +1,47 @@
+{
+  "slug": "kw-47-2026",
+  "kw": 47,
+  "year": 2026,
+  "date": "23. November 2026",
+  "headline": "Google Maps wird zum KI-Restaurant-Finder: 190.000 Buchungen über ChatGPT sind Warnsignal für dich",
+  "zahl_der_woche": {
+    "zahl": "190.000",
+    "kontext": "So viele Gäste buchten im September über ChatGPT – aber: 83 % deutscher Restaurants sind für KI unsichtbar, obwohl sie bei Google Maps ranken"
+  },
+  "news": [
+    {
+      "titel": "Google Maps startet KI-Suche in DACH: Dein Restaurant wird neu gefunden oder neu übersehen",
+      "was_passiert": "Google erweitert seinen KI-Modus auf über 30 europäische Länder, darunter Deutschland, Österreich und die Schweiz. Maps versteht jetzt Fragen in Alltagssprache wie: Veganes Restaurant mit Terrasse. Die KI gibt keine Linkliste, sondern konkrete Empfehlungen mit Bildern, Bewertungen und Preisen.",
+      "was_bedeutet_das": "Dein Restaurant muss nicht nur auf Google ranken, sondern auch von der KI empfohlen werden. Das sind zwei unterschiedliche Spielregeln. Die gute Nachricht: Google nutzt dein Profil-Daten, die du ohnehin aktualisieren solltest. Die schlechte: Bewertungsvolumen zählt doppelt – ein 5-Sterne-Restaurant mit 12 Bewertungen wird übersehen, eines mit 180 Bewertungen bei 4,7 Sternen nicht."
+    },
+    {
+      "titel": "ChatGPT bucht jetzt für echte Gäste: 190.000 Reservierungen im September, aber nur über OpenTable",
+      "was_passiert": "OpenTable verzeichnete über ChatGPT 190.000 Buchungen im September 2026. Das ist noch klein, wächst aber schneller als jeder andere OpenTable-Kanal. Resy und Yelp folgen in US-Kanada, TheFork startet in Europa. In Deutschland relevant: nur OpenTable-Restaurants tauchen auf.",
+      "was_bedeutet_das": "Falls du über OpenTable buchst, steckst du noch immer nicht drin – die meisten deutschen Restaurants nutzen Quandoo, TheFork oder resmio, die nicht an ChatGPT angebunden sind. Ohne dass es dein Verschulden ist, verpasst du bereits einen neuen Vertriebskanal. Deine beste Versicherung: Google-Profil vollständig halten, damit KI dich wenigstens dort findet, wenn Gäste über Google Maps suchen."
+    },
+    {
+      "titel": "Bewertungen sind 2026 keine Kür mehr – sie sind Überlebenspflicht",
+      "was_passiert": "Eine Analyse von 2026 zeigt: 83 % deutscher Restaurants verschwinden komplett aus KI-Antworten bei ChatGPT, Perplexity und Google AI, obwohl sie auf Google Maps sichtbar sind. Grund: Die KI braucht ein Mindest-Bewertungsvolumen und 4,5+ Sterne. 12 Top-Bewertungen reichen nicht. 180 Bewertungen bei 4,7 Sternen ja.",
+      "was_bedeutet_das": "Dein Bewertungs-Management ist nicht mehr Marketing-Zusatz. Es bestimmt, ob Gäste dich überhaupt finden. Wenn du die nächsten 2-3 Wochen 20-30 neue Bewertungen nicht schaffst, bist du für die schnell wachsende KI-Such-Nutzung unsichtbar. Dann bringst du kein Google-Profil-Update und keine perfekte Speisekarte – nichts wird dir helfen. Der richtige Fokus: Jede Woche 5-10 neue Bewertungen sammeln."
+    }
+  ],
+  "handlungsempfehlung": "Öffne Google Maps, suche deinen Ort + Restauranttyp, schreib dir auf wie viele Bewertungen die Top-3 haben. Frag heute 5 reguläre Gäste über QR-Code auf der Rechnung um eine Bewertung. Test: Frag ChatGPT, ob dein Restaurant in der Nähe als Option erscheint. Falls nicht: Bewertungen sind deine nächste Woche.",
+  "seo": {
+    "title": "Google Maps KI-Suche DACH | ChatGPT bucht 190K | KW 47",
+    "metaDescription": "KW 47: Google Maps wird zum KI-Restaurant-Finder in DACH, 190.000 ChatGPT-Buchungen. 83 % deutscher Restaurants sind unsichtbar. Handlungsanleitung.",
+    "keywords": "KI Gastronomie Deutschland, ChatGPT Restaurant reservieren, Google Maps KI-Suche, Restaurant Bewertungen KI, KI-Sichtbarkeit Restaurant",
+    "canonicalUrl": "https://www.ki-gastronomie.com/newsroom/kw-47-2026",
+    "datePublished": "2026-11-23T21:56:58.119Z",
+    "internalLinks": [
+      {
+        "url": "https://geo-gastro.vercel.app",
+        "text": "Kostenloser KI-Reputations-Check: Prüf jetzt, ob ChatGPT und Google AI dein Restaurant empfehlen"
+      },
+      {
+        "url": "https://aeo-gastro.vercel.app",
+        "text": "Prüfe kostenlos ob ChatGPT dein Restaurant findet – und warum Google Maps allein nicht reicht"
+      }
+    ]
+  },
+  "generatedAt": "2026-11-23T21:57:41.611Z"
+}
