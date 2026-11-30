@@ -1,0 +1,47 @@
+{
+  "slug": "kw-48-2026",
+  "kw": 48,
+  "year": 2026,
+  "date": "30. November 2026",
+  "headline": "Datassential-Datenbank verbindet 13 Millionen Restaurants mit KI-Tools: Dein Restaurant findet jetzt seinen Weg zu Claude, ChatGPT und Copilot",
+  "zahl_der_woche": {
+    "zahl": "13 Millionen",
+    "kontext": "So viele Gastronomiebetriebe liefert Datassential jetzt über einen KI-Agenten direkt in Claude, ChatGPT und Copilot - wer dort auftaucht, wird von KI-Nutzern entdeckt."
+  },
+  "news": [
+    {
+      "titel": "Datassential verbindet dein Restaurant direkt mit KI-Systemen",
+      "was_passiert": "<cite index=\"34-2,34-4\">Datassential hat im November einen neuen KI-Agenten gelauncht, der verifizierte Daten von über 13 Millionen globalen Betrieben direkt in KI-Tools wie Claude, ChatGPT und Copilot bringt.</cite> <cite index=\"34-3\">Die Speisekarten-Datenbank wurde mehr als verdreifacht und umfasst jetzt 1,4 Millionen Restaurant- und Barmenüs.</cite>",
+      "was_bedeutet_das": "Dein Restaurant ist nicht nur auf Google, sondern jetzt auch Teil der KI-Datenbank, die ChatGPT und andere Systeme nutzen. Das heißt konkret: Wenn ein Gast ChatGPT nach einem bestimmten Gericht fragt, kann er dein Restaurant jetzt direkt entdecken. Du musst nichts tun - aber nur wenn deine Daten in der Datenbank sauber sind (konsistente Öffnungszeiten, aktuelle Speisekarte, Bewertungen auf mehreren Plattformen)."
+    },
+    {
+      "titel": "Google zeigt seit Frühjahr 2026 offen, wenn Bewertungen gelöscht wurden",
+      "was_passiert": "<cite index=\"20-13\">Seit dem Frühjahr 2026 zeigt Google in Deutschland offen an, wenn Rezensionen nach Beschwerden entfernt wurden.</cite> <cite index=\"24-11,24-12\">Google blockierte oder entfernte 2025 über 292 Millionen richtlinienwidrige Bewertungen. Tripadvisor wehrte 2024 rund 2,7 Millionen betrügerische Bewertungen ab, Trustpilot entfernte 2024 rund 4,5 Millionen gefälschte Bewertungen.</cite>",
+      "was_bedeutet_das": "Die Transparenz bei Bewertungen steigt. Deine echten Bewertungen sehen jetzt Gäste klarer als zuvor. Die gute Nachricht: Plattformen kämpfen aktiv gegen Fake-Reviews - das schafft dir als ehrlicher Restaurantbetrieb mehr Vertrauen. Die praktische Aufgabe: Reagiere zügig auf neue echte Bewertungen, denn KI-Systeme lesen auch deine Antworten."
+    },
+    {
+      "titel": "KI-Concierge wird 2026 die am schnellsten wachsende Gastro-Anwendung",
+      "was_passiert": "<cite index=\"36-1,36-4\">Der KI-Concierge - Orientierung für Gäste zu Küche, Gerichten und Ernährungsempfehlungen - ist 2026 die am schnellsten wachsende sinnvolle KI-Anwendung im Restaurantbetrieb.</cite> <cite index=\"36-6\">Der KI-Concierge funktioniert innerhalb der digitalen Menüoberfläche (chatartige Fragen zur Karte) und in Oberflächen für den Hotel-Zimmerservice.</cite>",
+      "was_bedeutet_das": "Dein Gast sitzt am Tisch, öffnet die digitale Speisekarte und fragt per Chat: 'Welches Gericht ist glutenfrei und leicht?'. KI beantwortet die Frage sofort - ohne dass die Servicekraft noch kommen muss. Das spart dir Zeit beim Service und macht Gäste zufriedener. Viele moderne Kassensysteme und QR-Menü-Tools haben das schon eingebaut, du musst nur aktivieren."
+    }
+  ],
+  "handlungsempfehlung": "Öffne dein Google-Profil und deine OpenTable/TheFork-Listings: Sind Öffnungszeiten aktuell? Ist die Speisekarte mit Allergenen gekennzeichnet? Prüfe auf beiden Plattformen, ob die Daten identisch sind (gleiche Adresse, gleiche Telefon). Das ist die Basis für KI-Sichtbarkeit.",
+  "seo": {
+    "title": "KI-Datenbank mit 13 Mio. Restaurants | KI-Gastro-Newsroom KW 48",
+    "metaDescription": "KW 48 2026: Datassential verbindet dein Restaurant mit KI-Tools. Bewertungen transparenter. KI-Concierge als Top-Trend. Kostenlos testen.",
+    "keywords": "KI Gastronomie, Datassential Restaurant, KI-Sichtbarkeit Gastro, ChatGPT Restaurant finden",
+    "canonicalUrl": "https://www.ki-gastronomie.com/newsroom/kw-48-2026",
+    "datePublished": "2026-11-30T23:12:11.410Z",
+    "internalLinks": [
+      {
+        "url": "https://aeo-gastro.vercel.app",
+        "text": "Prüfe kostenlos ob ChatGPT dein Restaurant findet"
+      },
+      {
+        "url": "https://geo-gastro.vercel.app",
+        "text": "Kostenloser KI-Reputations-Check für Bewertungen"
+      }
+    ]
+  },
+  "generatedAt": "2026-11-30T23:12:31.407Z"
+}
