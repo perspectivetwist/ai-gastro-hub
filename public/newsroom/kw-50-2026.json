@@ -1,0 +1,47 @@
+{
+  "slug": "kw-49-2026",
+  "kw": 49,
+  "year": 2026,
+  "date": "07. Dezember 2026",
+  "headline": "140 Prozent mehr KI-Buchungen in zwei Monaten: Dein Restaurant muss jetzt sichtbar sein",
+  "zahl_der_woche": {
+    "zahl": "140 Prozent",
+    "kontext": "KI-Plattformen vermittelten im November 140 Prozent mehr Restaurantreservierungen als im September. Das ist nicht Hype, das ist dein neuer Vertriebskanal."
+  },
+  "news": [
+    {
+      "titel": "KI bucht für echte Gäste: ChatGPT-Integration wächst exponentiell",
+      "was_passiert": "KI-Plattformen vermittelten im Oktober 2026 gegenüber September um 120 Prozent mehr Restaurantreservierungen. Im November lag der Zuwachs bereits bei 140 Prozent. Das ist kein Nischenthema mehr, das ist Mainstream-Vertrieb. ChatGPT bucht seit August 2026 Restauranttische direkt im Chat über OpenTable, Resy und Yelp.",
+      "was_bedeutet_das": "Für Gastronomiebetriebe entsteht ein neuer digitaler Wettbewerb: Entscheidend ist nicht mehr nur die Sichtbarkeit bei Suchmaschinen, sondern zunehmend auch in KI-Antworten. Wenn dein Restaurant nicht über OpenTable bucht, taucht aktuell kein \"Reservieren\"-Knopf im ChatGPT-Chat auf. Prüfe diese Woche: Nutzt dein Betrieb OpenTable?"
+    },
+    {
+      "titel": "5-20 Stunden pro Woche sparen: Welche KI-Tools für kleine Restaurants rechnen",
+      "was_passiert": "Gut umgesetzte Software-KI spart pro Restaurant typischerweise 5 bis 20 Stunden Arbeitszeit pro Woche bei realistischen Tool-Kosten zwischen 30 und 500 Euro pro Monat. KI ist 2026 kein Zukunfts-Thema mehr, sondern ein Alltagswerkzeug mit klarem Business-Case. Der Invest bewegt sich typischerweise zwischen 30 und 500 Euro pro Monat.",
+      "was_bedeutet_das": "Das ist endlich die konkrete Rechnung. Wenn du 2-3 Tools richtig einsetzt (Bewertungs-Antworten, Personalplanung, Speisekarten-Optimierung), sparst du eine halbe Wochenstelle und zahlst dafür 50-200 Euro. Für den Einstieg empfiehlt sich die Kombination aus Claude Pro (20 USD pro Monat) für Speisekarten und Bewertungen, plus einem einfachen Reservierungssystem wie Resmio."
+    },
+    {
+      "titel": "Niederösterreich macht es kostenlos vor: KI-Workshops mit konkretem Nutzen",
+      "was_passiert": "Die kostenfreien KI-Workshops fanden im November und Dezember 2026 statt. Die Teilnahme ist für niederösterreichische Gastronomie- und Tourismusbetriebe kostenlos. Im Fokus standen Reservierungs- und Buchungssysteme, Reduktion von No-Shows, digitale Zeiterfassung, Dienstplan, Lohnverrechnung sowie der Einsatz von KI in der Gästekommunikation.",
+      "was_bedeutet_das": "Das Modell funktioniert: Praktische Workshops statt Marketing-Hype. Die Partner arbeiten bereits an der inhaltlichen Weiterentwicklung für 2027 unter Einbeziehung der Erfahrungen und konkreten Bedürfnisse der Betriebe. Die neuen Workshoptermine werden bis Ende Dezember bekannt gegeben. Deutschland und Schweiz sollten nachziehen. Melde dich bei deiner Wirtschaftskammer an, wenn Workshops in deiner Region geplant sind."
+    }
+  ],
+  "handlungsempfehlung": "Öffne diese Woche ChatGPT und frage: \"Welche guten Restaurants gibt es in meiner Gegend zum Brunch?\" Prüfe ob dein Restaurant erwähnt wird und ob ein Reservierungs-Button erscheint. Schreibe das Ergebnis auf. Das ist dein KI-Sichtbarkeits-Check in 10 Minuten.",
+  "seo": {
+    "title": "140% mehr KI-Buchungen: Dein Restaurant muss jetzt sichtbar sein | KI-Gastro-Newsroom KW 49 2026",
+    "metaDescription": "KW 49 2026: KI-Plattformen vermittelten im November 140% mehr Reservierungen. ChatGPT bucht jetzt für echte Gäste. Konkrete Handlung für dein Restaurant.",
+    "keywords": "KI Reservierungen Restaurant, ChatGPT Restaurant buchen, KI-Sichtbarkeit Gastronomie, Restaurantbuchung KI",
+    "canonicalUrl": "https://www.ki-gastronomie.com/newsroom/kw-49-2026",
+    "datePublished": "2026-12-07T23:41:00.297Z",
+    "internalLinks": [
+      {
+        "url": "https://aeo-gastro.vercel.app",
+        "text": "Prüfe kostenlos ob ChatGPT dein Restaurant findet"
+      },
+      {
+        "url": "https://agentready-gastro.vercel.app",
+        "text": "Prüfe ob KI-Agenten bei dir buchen können"
+      }
+    ]
+  },
+  "generatedAt": "2026-12-07T23:41:23.038Z"
+}
