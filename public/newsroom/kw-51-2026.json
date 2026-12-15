@@ -1,0 +1,47 @@
+{
+  "slug": "kw-50-2026",
+  "kw": 50,
+  "year": 2026,
+  "date": "15. Dezember 2026",
+  "headline": "ChatGPT bucht jetzt in DACH: Dein Restaurant muss in den KI-Reservierungssystemen sichtbar sein",
+  "zahl_der_woche": {
+    "zahl": "68 Prozent",
+    "kontext": "Zwei Drittel der Gäste wählen nur noch Restaurants mit 4+ Sternen – KI-Systeme verstärken diesen Trend: Bewertungen sind nicht Kür, sondern Überlebenspflicht."
+  },
+  "news": [
+    {
+      "titel": "The Fork und OpenTable integrieren ChatGPT: KI bucht dein Restaurant (oder nicht)",
+      "was_passiert": "The Fork und OpenTable haben ihre Plattformen direkt in ChatGPT integriert. Gäste finden und reservieren Restaurants jetzt im Chat – ohne Umweg über die Website. Wer dort nicht gelistet ist, verliert diese Buchungsquelle komplett.",
+      "was_bedeutet_das": "Du musst sofort checken: Steht dein Restaurant auf OpenTable, TheFork oder Resmio? Das Profil muss 100 Prozent aktuell sein (Öffnungszeiten, Speisekarte, Fotos), sonst empfiehlt ChatGPT deine Konkurrenz. Profil-Lücken = verlorene Gäste."
+    },
+    {
+      "titel": "ChatGPT baut eigene Restaurant-Profile auf: Google-Profil-Pflege zahlt sich jetzt doppelt aus",
+      "was_passiert": "ChatGPT baut mit Businesses eigene Unternehmensprofile auf, wo Betriebe ihr Profil beanspruchen und Daten korrigieren können. Das läuft noch als Beta (Dezember 2026), aber die Richtung ist klar: Wer sein Google-Profil heute sauber pflegt, kann die Angaben später einfach übernehmen.",
+      "was_bedeutet_das": "Dein Google-Profil ist jetzt dein Fundament für KI-Systeme. Aktuelle Tests von Google KI-Modus und ChatGPT zeigen: Restaurants ohne aktuelle Google-Präsenz fehlen in KI-Empfehlungen. Investiere diese Woche 30 Minuten: Fotos aktualisieren, Öffnungszeiten prüfen, Speisekarte hochladen."
+    },
+    {
+      "titel": "Niederösterreich: KI-Workshops enden – Berlin Digital Restaurant Day zeigte: KI ist kein Buzzword mehr",
+      "was_passiert": "Die Niederösterreich-Workshop-Reihe endete am 1. Dezember mit 'KI und digitale Tools für den Gastro-Alltag' im Haus der Digitalisierung Tulln. KI-Expertin Manuela Machner zeigte, wie digitale Reservierungs- und Buchungssysteme No-Shows reduzieren und wie Personalplanung erleichtert wird. Der Digital Restaurant Day in Berlin bewies: KI wurde nicht nur behauptet, sondern aus der Praxis erklärt – von Unternehmen, die zeigen, wie sie die Technologie konkret nutzen.",
+      "was_bedeutet_das": "KI ist 2027 kein Trend mehr – es ist Alltag. Gut umgesetzte Software-KI spart pro Restaurant typischerweise 5 bis 20 Stunden Arbeitszeit pro Woche bei realistischen Tool-Kosten zwischen 30 und 500 Euro pro Monat. Die Zeit der Workshops ist vorbei. Jetzt zählt: Welche Tools nutzen Konkurrenten in deiner Region schon – und welche Tools könnten dir sofort helfen?"
+    }
+  ],
+  "handlungsempfehlung": "Öffne OpenTable oder Resmio und prüfe in 10 Minuten: Ist dein Profil aktuell und vollständig? Fotografiere noch heute ein frisches Foto deines liebsten Gerichts für dein Google-Profil – das sehen ChatGPT-Nutzer als erstes.",
+  "seo": {
+    "title": "ChatGPT bucht jetzt in DACH: Restaurant sichtbar machen | KW 50 2026",
+    "metaDescription": "KW 50 2026: The Fork und OpenTable integrieren ChatGPT. Dein Restaurant muss überall gelistet sein – sonst verlierst du Buchungen.",
+    "keywords": "KI Restaurantbuchung ChatGPT, OpenTable KI Integration, DACH Restaurants KI-Sichtbarkeit",
+    "canonicalUrl": "https://www.ki-gastronomie.com/newsroom/kw-50-2026",
+    "datePublished": "2026-12-15T07:25:33.039Z",
+    "internalLinks": [
+      {
+        "url": "https://aeo-gastro.vercel.app",
+        "text": "Prüfe kostenlos ob ChatGPT dein Restaurant findet"
+      },
+      {
+        "url": "https://agentready-gastro.vercel.app",
+        "text": "Prüfe ob KI-Agenten bei dir buchen können"
+      }
+    ]
+  },
+  "generatedAt": "2026-12-15T07:25:54.637Z"
+}
