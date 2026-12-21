@@ -1,0 +1,47 @@
+{
+  "slug": "kw-51-2026",
+  "kw": 51,
+  "year": 2026,
+  "date": "21. Dezember 2026",
+  "headline": "92% deiner Gäste lesen Online-Bewertungen vor der Reservierung: Was du diese Woche damit anfängst",
+  "zahl_der_woche": {
+    "zahl": "92%",
+    "kontext": "92% der Verbraucher lesen Online-Bewertungen bevor sie ein Restaurant besuchen. Das bedeutet: Bewertungen sind dein stärkster Sichtbarkeitshebel für neue Gäste."
+  },
+  "news": [
+    {
+      "titel": "KI-Bewertungsmanagement rechnet sich jetzt konkret",
+      "was_passiert": "45% nutzen bereits KI für Restaurantempfehlungen. KI-Systeme favorisieren Restaurants mit hohem Bewertungsvolumen und 4,5+ Sternen. Ein Restaurant mit 12 Fünf-Sterne-Bewertungen taucht dort nicht auf. Eines mit 180 Bewertungen bei 4,7 Sternen schon.",
+      "was_bedeutet_das": "Jedes Sternchen mehr hebt die Buchungsrate um 5 bis 9 Prozent, je nach Plattform. Restaurants die innerhalb von 24 Stunden auf Bewertungen antworten, haben eine 0,12 Punkte höhere Durchschnittsbewertung als solche die nicht antworten. Das ist messbar."
+    },
+    {
+      "titel": "Österreich zeigt die Praktik: KI-Workshops für Gastronomen endeten erfolgreich",
+      "was_passiert": "Sechs kostenfreie KI-Workshops für Gastronomiebetriebe fanden zwischen Ende September und Anfang Dezember 2026 statt. KI-Expertin Manuela Machner zeigte unter anderem, wie digitale Reservierungs- und Buchungssysteme dazu beitragen können, No-Shows zu reduzieren.",
+      "was_bedeutet_das": "In der Schweiz und Österreich haben Tourismus-Verbände die Trainings in die Fläche gebracht. Deutschland hinkt hinterher. Wenn du kein formales Training brauchst: ChatGPT wird am häufigsten empfohlen und ist kein Setup, sofort nutzbar."
+    },
+    {
+      "titel": "Kleine Restaurants verschwinden in KI-Suche: 83% sind unsichtbar",
+      "was_passiert": "83% der deutschen Restaurants tauchen in KI-Suchanfragen gar nicht auf, obwohl dieselben Betriebe bei Google Maps gut ranken. Suchmaschine und KI haben unterschiedliche Sichtbarkeitsschwellen. Wer heute Bewertungsvolumen aufbaut, baut gleichzeitig KI-Sichtbarkeit auf.",
+      "was_bedeutet_das": "Das ist kein Zufall. ChatGPT, Gemini und Perplexity bevorzugen Restaurants mit vielen aktuellen Bewertungen. Dein Google-Profil allein reicht nicht mehr. Du brauchst aktives Bewertungsmanagement, nicht nur Reaktion."
+    }
+  ],
+  "handlungsempfehlung": "Prüfe diese Woche dein Google-Profil: Ist die Öffnungszeit aktuell? Sind Fotos von dieser Saison online? Dann nutze ChatGPT 30 Minuten, um Entwürfe für Antworten auf deine letzten 5 Bewertungen zu schreiben. Die KI spart dir die Schreibzeit, du behältst die Kontrolle.",
+  "seo": {
+    "title": "92% lesen Bewertungen: Dein KI-Vorteil | KI-Gastro-Newsroom KW 51",
+    "metaDescription": "KW 51: Bewertungen sind jetzt Sichtbarkeitspflicht in KI-Suche. 83% der Restaurants sind unsichtbar. Handlung diese Woche.",
+    "keywords": "KI Bewertungen Restaurant, Restaurant Bewertungsmanagement, ChatGPT Gastro, KI-Sichtbarkeit Restaurant",
+    "canonicalUrl": "https://www.ki-gastronomie.com/newsroom/kw-51-2026",
+    "datePublished": "2026-12-21T19:43:11.243Z",
+    "internalLinks": [
+      {
+        "url": "https://geo-gastro.vercel.app",
+        "text": "Kostenloser KI-Reputations-Check: Prüfe ob ChatGPT dein Restaurant empfiehlt"
+      },
+      {
+        "url": "https://aeo-gastro.vercel.app",
+        "text": "Prüfe kostenlos ob ChatGPT dein Restaurant findet"
+      }
+    ]
+  },
+  "generatedAt": "2026-12-21T19:43:30.051Z"
+}
