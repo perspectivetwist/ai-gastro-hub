@@ -1,0 +1,47 @@
+{
+  "slug": "kw-52-2026",
+  "kw": 52,
+  "year": 2026,
+  "date": "28. Dezember 2026",
+  "headline": "45 Prozent nutzen KI für Restaurantempfehlungen: Dein Google-Profil zählt jetzt doppelt",
+  "zahl_der_woche": {
+    "zahl": "45%",
+    "kontext": "Jeder zweite Gast nutzt ChatGPT oder Gemini, um ein Restaurant zu finden. Ohne vollständiges Google-Profil wirst du übersehen."
+  },
+  "news": [
+    {
+      "titel": "KI favorisiert Restaurants mit 180+ Bewertungen bei 4,5+ Sternen",
+      "was_passiert": "ChatGPT und Gemini empfehlen bevorzugt Restaurants mit hohem Bewertungsvolumen und durchschnittlich mindestens 4,5 Sternen. Ein Restaurant mit 12 Fünf-Stern-Bewertungen taucht dagegen nicht auf, eines mit 180 Bewertungen bei 4,7 Sternen schon.",
+      "was_bedeutet_das": "Du brauchst nicht nur gute Bewertungen, sondern auch genug davon. Starte jetzt: Frag regelmäßig Gäste nach Bewertungen und aktiviere Erinnerungsfunktionen in deinem Reservierungssystem. 20-30 neue Bewertungen pro Monat verändern deine Sichtbarkeit messbar."
+    },
+    {
+      "titel": "OpenTable erweitert KI: Fragen in normaler Sprache statt Datenexporte",
+      "was_passiert": "OpenTable hat 20+ neue KI-Funktionen gelauncht. Mit Conversational Reporting kannst du Fragen auf Deutsch stellen wie 'Wie waren meine Zahlen letzten Mittwoch' und bekommst verständliche Antworten statt Tabellen. Parallel arbeitet OpenTable mit Google, ChatGPT und Perplexity zusammen.",
+      "was_bedeutet_das": "Falls du OpenTable nutzt: Diese neue Funktion spart dir 2-4 Stunden Datenbeschaffung pro Woche. Wichtiger noch: OpenTable-Restaurants werden jetzt direkt in KI-Suchen angeboten. Prüfe diese Woche, ob du dort angemeldet bist."
+    },
+    {
+      "titel": "KI-Essensbilder auf Lieferando: Was läuft schief und was bedeutet das für dich",
+      "was_passiert": "Lieferando teste KI-generierte Produktfotos auf seinen Speisekarten. Viele Bilder wirken unrealistisch oder unappetitlich. Lieferando pausierte das Tool und arbeitet an Verbesserungen. Die technische Fehlerquote ist niedrig, aber psychologisch wirken KI-Bilder oft zu perfekt oder falsch.",
+      "was_bedeutet_das": "Nutze für Deine Lieferando-Einträge echte Fotos deiner Gerichte, nicht KI-generierte. Gäste vergleichen Foto mit Realität – stimmt das nicht überein, gibt es negative Bewertungen. Eine Stunde investieren: Lade 10-15 echte Produktfotos hoch statt auf KI zu setzen."
+    }
+  ],
+  "handlungsempfehlung": "Prüfe diese Woche dein Google-Profil: Ist die Öffnungszeit aktuell? Sind Fotos vorhanden? Dann aktiviere die Bewertungseinladungen in deinem Reservierungssystem (falls vorhanden). Das ist die schnellste Methode, um bei ChatGPT sichtbar zu werden.",
+  "seo": {
+    "title": "KI favorisiert Restaurants mit vielen Bewertungen | KI-Gastro-Newsroom KW 52",
+    "metaDescription": "45% der Gäste nutzen ChatGPT/Gemini: Diese Woche das Google-Profil perfekt ausfüllen und die Bewertungsrate erhöhen. Praxis-Checkliste für kleine Restaurants.",
+    "keywords": "KI Restaurantempfehlung, ChatGPT Restaurant finden, Google Bewertungen Sichtbarkeit, OpenTable KI 2026, Lieferando KI-Fotos",
+    "canonicalUrl": "https://www.ki-gastronomie.com/newsroom/kw-52-2026",
+    "datePublished": "2026-12-28T20:40:47.402Z",
+    "internalLinks": [
+      {
+        "url": "https://aeo-gastro.vercel.app",
+        "text": "Prüfe kostenlos, ob ChatGPT dein Restaurant findet"
+      },
+      {
+        "url": "https://geo-gastro.vercel.app",
+        "text": "Kostenloser KI-Reputations-Check: Deine Bewertungen in der KI-Suche"
+      }
+    ]
+  },
+  "generatedAt": "2026-12-28T20:41:06.589Z"
+}
